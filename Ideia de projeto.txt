@@ -1,0 +1,36 @@
+Ideia de projeto: comércio de materiais elétricos
+
+Será desenvolvido um sistema ERP para um comércio de materiais elétricos, contemplando back/front-end. 
+
+Usuários: gestores, compradores, vendedores e estoquistas. 
+
+Telas: login, módulo de compras, módulo de vendas, módulo admnistrativo e módulo de estoque. 
+
+Login será realizado com e-mail e senha, para cadastro de novos usuários, teremos a opção de "registre-se", onde o usuário se submeterá ao processo de registro, inserindo nome, e-mail e senha.
+O registro de novos usuários deverá ser aprovado pelos gestores da área. 
+
+O módulo de compras contemplará os campos: 
+* Ordem de compra casada
+* Ordem de compra para estoque
+* Relatório de materiais com maior giro
+* Relatório de itens com baixa quantidade em estoque
+* Cadastro de itens 
+
+O módulo de compras de vendas contemplará os campos: 
+* Cotação
+* Carteira de clientes
+* Pedido
+* Consulta vendas por período
+* Relatório de atividades
+
+O módulo admnistrativo contemplará os campos: 
+* Usuários 
+* Relatório geral de vendas 
+* Futuro desenvolvimento de um sub-módulo financeiro dentro do módulo admnistrativo.
+
+O módulo de estoque contemplará: 
+* Tela de acesso aos itens no estoque
+* Recebimento de materiais 
+* Localização de itens
+
+Projeto em construção - etapa de criação de telas no canva: https://www.canva.com/design/DAHMvNhQXWc/fLwIzlZMKJshULyyyUaIwg/edit?ui=e30
